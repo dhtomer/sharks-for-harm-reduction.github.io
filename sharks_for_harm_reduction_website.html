@@ -1,0 +1,255 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Sharks for Harm Reduction</title>
+  <style>
+    :root {
+      /* NSU MD–inspired palette (admin-safe, neutral) */
+      --primary: #003A8F; /* deep academic blue */
+      --secondary: #0077C8; /* NSU-style accent blue */
+      --background: #f7f9fb;
+      --text: #1f2933;
+      --accent: #e8f1fb;
+    }
+
+    body {
+      margin: 0;
+      font-family: 'Inter', -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+      color: var(--text);
+      background: var(--background);
+      line-height: 1.6;
+    }
+
+    header {
+      background: linear-gradient(135deg, var(--primary), var(--secondary));
+      color: white;
+      padding: 4rem 2rem;
+      text-align: center;
+    }
+
+    header h1 {
+      margin-bottom: 0.5rem;
+      font-size: 2.5rem;
+    }
+
+    header p {
+      max-width: 800px;
+      margin: 0 auto;
+      font-size: 1.1rem;
+    }
+
+    nav {
+      background: white;
+      border-bottom: 1px solid #e5e7eb;
+      position: sticky;
+      top: 0;
+      z-index: 10;
+    }
+
+    nav ul {
+      display: flex;
+      justify-content: center;
+      list-style: none;
+      padding: 0.75rem;
+      margin: 0;
+      gap: 1.5rem;
+    }
+
+    nav a {
+      text-decoration: none;
+      color: var(--primary);
+      font-weight: 600;
+    }
+
+    nav a:hover {
+      text-decoration: underline;
+    }
+
+    section {
+      padding: 4rem 2rem;
+      max-width: 1000px;
+      margin: 0 auto;
+    }
+
+    section h2 {
+      color: var(--primary);
+      margin-bottom: 1rem;
+    }
+
+    .cards {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+      gap: 1.5rem;
+      margin-top: 2rem;
+    }
+
+    .card {
+      background: white;
+      padding: 1.5rem;
+      border-radius: 12px;
+      box-shadow: 0 4px 12px rgba(0,0,0,0.05);
+    }
+
+    .card h3 {
+      margin-top: 0;
+      color: var(--secondary);
+    }
+
+    .highlight {
+      background: var(--accent);
+      border-left: 6px solid var(--secondary);
+      padding: 1.5rem;
+      border-radius: 8px;
+      margin-top: 2rem;
+    }
+
+    footer {
+      background: #0f172a;
+      color: #cbd5e1;
+      text-align: center;
+      padding: 2rem 1rem;
+      font-size: 0.9rem;
+    }
+
+    footer a {
+      color: #7dd3fc;
+      text-decoration: none;
+    }
+  </style>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+
+    <header>
+    <h1>Sharks for Harm Reduction</h1>
+    <p>
+      A student-led organization at Nova Southeastern University Dr. Kiran C. Patel College of Allopathic Medicine
+      dedicated to evidence-informed public health education, overdose prevention, and infectious disease awareness.
+    </p>
+  </header>
+
+    <nav>
+    <ul>
+      <li><a href="#about">About</a></li>
+      <li><a href="#mission">Mission</a></li>
+      <li><a href="#programs">Programs</a></li>
+      <li><a href="#resources">Resources</a></li>
+      <li><a href="#events">Events</a></li>
+      <li><a href="#get-involved">Get Involved</a></li>
+    </ul>
+  </nav>
+
+    <section id="about">
+    <h2>About Us</h2>
+    <p>
+      Sharks for Harm Reduction is a Nova Southeastern University medical student organization focused on
+      public health education, prevention, and community engagement. We promote evidence-informed strategies
+      shown to reduce preventable morbidity and mortality associated with substance use and infectious diseases.
+    </p>
+    <p>
+      Our work emphasizes professionalism, safety, respect, and alignment with institutional policies
+      and applicable Florida law. All activities are conducted in collaboration with faculty advisors
+      and community partners.
+    </p>
+  </section>
+
+    <section id="mission">
+    <h2>Our Mission</h2>
+    <div class="highlight">
+      To educate, advocate, and collaborate in support of evidence-based public health interventions that
+      reduce overdose risk, promote infectious disease prevention, and facilitate access to appropriate
+      medical and support services.
+    </div>
+  </section>
+
+  <section id="programs">
+    <h2>What We Do</h2>
+    <div class="cards">
+            <div class="card">
+        <h3>Overdose Prevention Education</h3>
+        <p>
+          We provide education on recognizing opioid overdose and the appropriate use of naloxone, in
+          accordance with public health guidance and state regulations.
+        </p>
+      </div>
+            <div class="card">
+        <h3>Infectious Disease Awareness</h3>
+        <p>
+          We support awareness of HIV and hepatitis B/C screening recommendations, vaccination education,
+          and linkage to clinical care through established health systems.
+        </p>
+      </div>
+      <div class="card">
+        <h3>Education & Advocacy</h3>
+        <p>
+          Through events, workshops, and outreach, we educate students and community members on evidence-based
+          harm reduction and public health policy.
+        </p>
+      </div>
+      <div class="card">
+        <h3>Linkage to Care</h3>
+        <p>
+          We connect individuals to substance use treatment, medical services, and recovery resources through
+          partnerships with local organizations.
+        </p>
+      </div>
+    </div>
+  </section>
+
+    <section id="resources">
+    <h2>Resources</h2>
+    <div class="cards">
+      <div class="card">
+        <h3>Overdose Prevention</h3>
+        <p>Information on recognizing opioid overdose, naloxone use, and Good Samaritan protections.</p>
+      </div>
+      <div class="card">
+        <h3>Testing & Prevention</h3>
+        <p>Guidance on HIV and hepatitis B/C testing, vaccination education, and linkage to care.</p>
+      </div>
+      <div class="card">
+        <h3>Treatment & Recovery</h3>
+        <p>Connections to local substance use treatment, recovery support, and mental health services.</p>
+      </div>
+    </div>
+  </section>
+
+  <section id="events">
+    <h2>Events</h2>
+    <p>
+      We host educational talks, naloxone trainings, community outreach events, and policy discussions
+      throughout the academic year. Upcoming events will be posted here.
+    </p>
+  </section>
+
+      <section id="get-involved">
+    <h2>Get Involved</h2>
+    <p>
+      Membership is open to NSU MD students interested in public health, preventive medicine, ethics,
+      policy, and community service.
+    </p>
+    <div class="highlight">
+      <p>
+        <strong>Student Participation:</strong> Activities focus on education, advocacy, research, and
+        collaboration with approved community partners under faculty supervision.
+      </p>
+      <p><a href="https://forms.gle/REPLACE_WITH_FORM" target="_blank">Student Interest Form →</a></p>
+    </div>
+  </section>
+
+    <footer>
+    <p>
+      © 2026 Sharks for Harm Reduction · Student Organization · Nova Southeastern University Dr. Kiran C. Patel College of Allopathic Medicine
+    </p>
+    <p>
+      This organization is student-led and operates under faculty advisement. Views expressed are educational
+      in nature and do not represent official positions of Nova Southeastern University.
+    </p>
+  </footer>
+
+</body>
+</html>
